@@ -46,6 +46,10 @@ pnpm test
 pnpm build
 ```
 
+For deployment smoke tests, request `/api/live` (HTTP 200 and `status: live`) to
+verify that the application server is responding. This endpoint does not attest
+to browser storage, external map services, or real-world trail conditions.
+
 ## Production roadmap
 
 The following require separate infrastructure and policy work:
